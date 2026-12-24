@@ -1,45 +1,71 @@
 * {
-    font-family: alice;
+    margin: 0;
+    padding: 0;
 }
 
-html {
-    width: 100%;
+:root {
+    font-family: alice;
+    color: #573A37;
+    line-height: 1.5;
+    font-size: 16px;
 }
+
+/*
+    Quick note: I could have downloaded the image but chose to work with url + filters just for the sake of it
+*/
 
 body {
-    margin: 0;
-    padding: 10px;
+    display: flow-root;
     background: no-repeat center/cover url('https://p2.trrsf.com/image/fget/cf/0/0/images.terra.com/2022/08/18/1754338928-cupcake-cafe-chantilly.jpg');
     backdrop-filter: blur(12px) brightness(0.6) sepia(0.65) saturate(1.4) hue-rotate(-16deg) drop-shadow(10px 10px 10px black);
-    justify-items: center;
 }
 
-main {
-    padding: 48px;
-    margin: 14px;
+#page {
+    padding: 24px;
+    margin: 48px auto 28px;
     max-width: 800px;
     background-color: #F0E8C2;
     border-radius: 24px;
     box-sizing: border-box;
 }
 
+main section+section {
+    margin-top: 24px;
+}
+
+article {
+    padding: 24px;
+}
+
+#about p+p,
+#instructions p+p {
+    margin-top: 12px;
+}
+
+li {
+    margin-left: 30px;
+    padding-left: 15px;
+}
+
 footer {
     text-align: center;
     font-weight: normal;
     color: #F0E8C2;
-    margin: 40px 0px 40px 0px;
+    margin-bottom: 48px;
 }
 
 img {
     aspect-ratio: 47/25;
     object-fit: cover;
     width: 100%;
-    border-radius: inherit;
+    border-radius: 24px;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-weight: normal;
     color: #291B1A;
+    margin-bottom: 4px;
 }
 
 h1 {
@@ -47,18 +73,5 @@ h1 {
 }
 
 h2 {
-   font-size: 24px;
-}
-
-p, li {
-    color: #573A37;
-}
-
-p {
-    font-size: 16px;
-    line-height: 1.6;
-}
-
-li {
-    line-height: 1.8;
+    font-size: 24px;
 }
